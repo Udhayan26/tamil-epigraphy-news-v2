@@ -1,7 +1,7 @@
-Last updated: 2026-12-11 12:23 UTC
-new articles today: 7   |   last 7 days: 53   |   research papers: 757
-articles kept: 9111
-urls checked: 28909 of 28909 (rejected 18054, unreachable 1746, waiting 0)
+Last updated: 2026-12-12 12:32 UTC
+new articles today: 4   |   last 7 days: 54   |   research papers: 757
+articles kept: 9115
+urls checked: 28914 of 28914 (rejected 18055, unreachable 1746, waiting 0)
 wayback: done (473 jobs); links found so far 62770; jobs skipped 82; top: archaeology.org 52747, timesofindia.indiatimes.com 1397, hindutamil.in 1262, thehindu.com 1197, newindianexpress.com 670, dinamani.com 638
 archives: The Hindu print archive: next 2006-03-02
 gdelt: done (57 queries)
